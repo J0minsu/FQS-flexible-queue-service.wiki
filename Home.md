@@ -430,7 +430,7 @@ DB 의 라우팅 정보를 수정하고, Gateway 라우팅 정보를 갱신합�
 
 - 대기열 CRUD 기능 개발
 - Docker Out Of Docker 를 통한 동적 인스턴스 생성 기능 개발
-  - 배포 및 라이브러리화
+- 배포 및 라이브러리화
 - Java, Spring 버전 SDK 를 제작
 - 사용하기 쉽도록 docs를 제작 
  
@@ -440,11 +440,11 @@ DB 의 라우팅 정보를 수정하고, Gateway 라우팅 정보를 갱신합�
 조민수 | 부팀장 | Queue | [J0minsu GitHub](https://github.com/J0minsu)
 
 - 각 대기열 사용 기능 개발
-  - Event Sourcing
-- event store 개발 완료
-- Kafka Streams 로 대기열 별 메세지 분리 보관
-- replay 기능 개발
-  - 서비스 설명 docs 제작
+- Event Sourcing
+  - event store 개발 완료
+  - Kafka Streams 로 대기열 별 메세지 분리 보관
+  - replay 기능 개발
+- 서비스 설명 docs 제작
 
 
 팀원명 | 팀 포지션 | 주요 기능 | Git 
@@ -452,12 +452,12 @@ DB 의 라우팅 정보를 수정하고, Gateway 라우팅 정보를 갱신합�
 김준현 | 팀원 | Gateway | [whitejh GitHub](https://github.com/whitejh)
 
 - Gateway 라우팅 정보 동적 관리 기능 구현
-- 대기열 큐 생성될 때마다 새로운 경로 생성되게끔 필터링 처리 개발
+  - 대기열 큐 생성될 때마다 새로운 경로 생성되게끔 필터링 처리 개발
 - Gateway 필터에서 JWT 검증
   - JWT 토큰의 유효성을 검증하고, 토큰에서 Claims 정보를 추출. 추출한 사용자 정보는 헤더에 저장하여 각 서비스로 전달
-  - ▶ 모니터링
-- Prometheus를 통해 메트릭 데이터 수집하여 Grafana로 시각화
-- Loki를 통해 로그 수집하여 Grafana로 시각화
+- 모니터링
+  - Prometheus를 통해 메트릭 데이터 수집하여 Grafana로 시각화
+  - Loki를 통해 로그 수집하여 Grafana로 시각화
 
 
 팀원명 | 팀 포지션 | 주요 기능 | Git 
@@ -465,7 +465,7 @@ DB 의 라우팅 정보를 수정하고, Gateway 라우팅 정보를 갱신합�
 김정용 | 팀원 | Auth, User | [dragon0622 GitHub](https://github.com/dragon0622)
 
 - jwt 를 이용한 인증/인가 구현
-- 계정 권한 분리 및 계정 권한에 따른 계정 생성 및 조회 api 구현
-  - ▶ 결제
-- 카카오페이 단건 결제 api 연동 및 결제 정보 저장
-- 결제 페이지 개발
+  - 계정 권한 분리 및 계정 권한에 따른 계정 생성 및 조회 api 구현
+- 결제
+  - 카카오페이 단건 결제 api 연동 및 결제 정보 저장
+  - 결제 페이지 개발
